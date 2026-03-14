@@ -1,0 +1,3078 @@
+#-----------------------------------------------------------
+# Vivado v2024.2 (64-bit)
+# SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
+# IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+# SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+# Start of session at: Sat Jan  3 16:32:04 2026
+# Process ID         : 14900
+# Current directory  : D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID
+# Command line       : vivado.exe -gui_launcher_event rodinguilauncherevent3292 D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.xpr
+# Log file           : D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID/vivado.log
+# Journal file       : D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID\vivado.jou
+# Running On         : Dani
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26200
+# Processor Detail   : AMD Ryzen 9 6900HX with Radeon Graphics        
+# CPU Frequency      : 3294 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 16
+# Host memory        : 16388 MB
+# Swap memory        : 15032 MB
+# Total Virtual      : 31420 MB
+# Available Virtual  : 12676 MB
+#-----------------------------------------------------------
+start_gui
+open_project {D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID/IF_ID.xpr}
+INFO: [Project 1-313] Project file moved from 'C:/Users/student/Desktop/APM-335CC/LUCRAREA3/IF_ID' since last save.
+INFO: [filemgmt 56-3] Default IP Output Path : Could not find the directory 'D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID/IF_ID.gen/sources_1'.
+Scanning sources...
+Finished scanning sources
+INFO: [Project 1-230] Project 'IF_ID.xpr' upgraded for this version of Vivado.
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'D:/Downloads/Vivado/2024.2/data/ip'.
+open_project: Time (s): cpu = 00:00:14 ; elapsed = 00:00:06 . Memory (MB): peak = 1168.984 ; gain = 67.391
+update_compile_order -fileset sources_1
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-12493] Simulation top is 'RISC_V_TB'
+WARNING: [Vivado 12-13340] Unable to auto find GCC executables from simulator install path! (path not set)
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID/IF_ID.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-72] Using boost library from 'D:/Downloads/Vivado/2024.2/tps/boost_1_72_0'
+INFO: [SIM-utils-54] Inspecting design source files for 'RISC_V_TB' in fileset 'sim_1'...
+INFO: [SIM-utils-43] Exported 'D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID/IF_ID.sim/sim_1/behav/xsim/code.mem'
+INFO: [SIM-utils-43] Exported 'D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID/IF_ID.sim/sim_1/behav/xsim/code.mem'
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID/IF_ID.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -prj RISC_V_TB_vlog.prj"
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID/IF_ID.srcs/sources_1/new/ALU.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ALU
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID/IF_ID.srcs/sources_1/new/ALUcontrol.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ALUcontrol
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID/IF_ID.srcs/sources_1/new/EX.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module EX
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID/IF_ID.srcs/sources_1/new/EX_MEM.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module EX_MEM
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID/IF_ID.srcs/sources_1/new/ID.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ID
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID/IF_ID.srcs/sources_1/new/ID_EX_reg.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ID_EX_reg
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID/IF_ID.srcs/sources_1/new/IF.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module IF
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID/IF_ID.srcs/sources_1/new/MEM_WB.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module MEM_WB
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID/IF_ID.srcs/sources_1/imports/IF_ID/PC.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module PC
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID/IF_ID.srcs/sources_1/imports/IF_ID/adder.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module adder
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID/IF_ID.srcs/sources_1/new/and.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module and_gate
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID/IF_ID.srcs/sources_1/imports/IF_ID/control_path.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module control_path
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID/IF_ID.srcs/sources_1/new/data_memory.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module data_memory
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID/IF_ID.srcs/sources_1/new/forwarding.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module forwarding
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID/IF_ID.srcs/sources_1/new/hazard_detection.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module hazard_detection
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID/IF_ID.srcs/sources_1/imports/IF_ID/if_id_pipe.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module IF_ID_reg
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID/IF_ID.srcs/sources_1/imports/IF_ID/imm_gen.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module imm_gen
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID/IF_ID.srcs/sources_1/imports/IF_ID/instruction_memory.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module instruction_memory
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID/IF_ID.srcs/sources_1/imports/IF_ID/mux2_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mux2_1
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID/IF_ID.srcs/sources_1/new/mux4_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mux4_1
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID/IF_ID.srcs/sources_1/imports/IF_ID/registers.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module registers
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID/IF_ID.srcs/sources_1/imports/IF_ID/risc_v.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module RISC_V_IF_ID
+WARNING: [VRFC 10-3248] data object 'forwardA' is already declared [D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID/IF_ID.srcs/sources_1/imports/IF_ID/risc_v.v:86]
+WARNING: [VRFC 10-9364] second declaration of 'forwardA' is ignored [D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID/IF_ID.srcs/sources_1/imports/IF_ID/risc_v.v:86]
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID/IF_ID.srcs/sim_1/new/test_riscv.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module RISC_V_TB
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID/IF_ID.sim/sim_1/behav/xsim/glbl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module glbl
+run_program: Time (s): cpu = 00:00:00 ; elapsed = 00:00:05 . Memory (MB): peak = 1171.301 ; gain = 0.000
+INFO: [USF-XSim-69] 'compile' step finished in '5' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID/IF_ID.sim/sim_1/behav/xsim'
+"xelab --incr --debug all --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot RISC_V_TB_behav xil_defaultlib.RISC_V_TB xil_defaultlib.glbl -log elaborate.log"
+Vivado Simulator v2024.2.0
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: D:/Downloads/Vivado/2024.2/bin/unwrapped/win64.o/xelab.exe --incr --debug all --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot RISC_V_TB_behav xil_defaultlib.RISC_V_TB xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.PC
+Compiling module xil_defaultlib.instruction_memory
+Compiling module xil_defaultlib.adder
+Compiling module xil_defaultlib.mux2_1
+Compiling module xil_defaultlib.IF
+Compiling module xil_defaultlib.IF_ID_reg
+Compiling module xil_defaultlib.registers
+Compiling module xil_defaultlib.imm_gen
+Compiling module xil_defaultlib.ID
+Compiling module xil_defaultlib.ID_EX_reg
+Compiling module xil_defaultlib.mux4_1
+Compiling module xil_defaultlib.ALUcontrol
+Compiling module xil_defaultlib.ALU
+Compiling module xil_defaultlib.EX
+Compiling module xil_defaultlib.EX_MEM
+Compiling module xil_defaultlib.forwarding
+Compiling module xil_defaultlib.data_memory
+Compiling module xil_defaultlib.and_gate
+Compiling module xil_defaultlib.MEM_WB
+Compiling module xil_defaultlib.hazard_detection
+Compiling module xil_defaultlib.control_path
+Compiling module xil_defaultlib.RISC_V_IF_ID
+Compiling module xil_defaultlib.RISC_V_TB
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot RISC_V_TB_behav
+run_program: Time (s): cpu = 00:00:01 ; elapsed = 00:00:08 . Memory (MB): peak = 1171.301 ; gain = 0.000
+INFO: [USF-XSim-69] 'elaborate' step finished in '9' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID/IF_ID.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "RISC_V_TB_behav -key {Behavioral:sim_1:Functional:RISC_V_TB} -tclbatch {RISC_V_TB.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Time resolution is 1 ps
+source RISC_V_TB.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+Dupa 4_1 Inainte de mux2_1
+xxxxxxxx
+00000000
+0
+xxxxxxxx
+Inainte de mux
+00000000
+00000000
+00000000
+00000000
+Dupa ALU
+2
+xxxxxxxx
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+xxxxxxxx
+Dupa ALU
+2
+00000000
+00000000000000000000000000000000
+xxxxxxxx
+Dupa 4_1 Inainte de mux2_1
+00000000
+00000000
+0
+00000000
+Dupa ALU
+2
+00000000
+00000000000000000000000000000000
+00000000
+Inainte de mux
+00000001
+00000000
+00000000
+00000000
+Dupa ALU
+2
+00000001
+00000000000000000000000000000000
+00000000
+Dupa ALU
+2
+00000001
+00000000000000000000000000000000
+00000001
+Dupa 4_1 Inainte de mux2_1
+00000000
+00000001
+1
+00000001
+Inainte de mux
+00000001
+00000001
+00000000
+00000001
+Dupa ALU
+2
+00000001
+00000000000000000000000000000001
+00000001
+Dupa 4_1 Inainte de mux2_1
+00000001
+00000001
+1
+00000001
+Dupa ALU
+2
+00000001
+00000000000000000000000000000001
+00000002
+Dupa 4_1 Inainte de mux2_1
+00000001
+00000000
+0
+00000001
+Inainte de mux
+00000001
+00000002
+00000001
+00000002
+Dupa 4_1 Inainte de mux2_1
+00000002
+00000000
+0
+00000002
+Dupa ALU
+0
+00000001
+00000000000000000000000000000010
+00000002
+Dupa ALU
+0
+00000002
+00000000000000000000000000000010
+00000000
+Dupa 4_1 Inainte de mux2_1
+00000001
+00000000
+0
+00000001
+Dupa ALU
+0
+00000002
+00000000000000000000000000000001
+00000000
+Dupa 4_1 Inainte de mux2_1
+00000001
+00000001
+1
+00000001
+Inainte de mux
+00000001
+00000001
+00000002
+00000000
+Dupa 4_1 Inainte de mux2_1
+00000002
+00000001
+1
+00000001
+Dupa ALU
+1
+00000000
+00000000000000000000000000000001
+00000000
+Dupa ALU
+1
+00000002
+00000000000000000000000000000001
+00000001
+Dupa ALU
+1
+00000002
+00000000000000000000000000000001
+00000003
+Dupa 4_1 Inainte de mux2_1
+00000002
+00000004
+1
+00000004
+Inainte de mux
+00000005
+00000004
+00000000
+00000003
+Dupa ALU
+2
+00000000
+00000000000000000000000000000100
+00000003
+Dupa 4_1 Inainte de mux2_1
+00000000
+00000004
+1
+00000004
+Dupa ALU
+2
+00000005
+00000000000000000000000000000100
+00000004
+Dupa 4_1 Inainte de mux2_1
+00000003
+00000004
+1
+00000004
+Dupa ALU
+2
+00000005
+00000000000000000000000000000100
+00000009
+Dupa 4_1 Inainte de mux2_1
+00000003
+00000008
+1
+00000008
+Inainte de mux
+00000000
+00000008
+00000003
+00000009
+Dupa ALU
+2
+00000000
+00000000000000000000000000001000
+00000009
+Dupa 4_1 Inainte de mux2_1
+00000009
+00000008
+1
+00000008
+Dupa ALU
+2
+00000000
+00000000000000000000000000001000
+00000008
+Dupa 4_1 Inainte de mux2_1
+00000008
+00000008
+1
+00000008
+Dupa 4_1 Inainte de mux2_1
+00000008
+0000005c
+0
+00000008
+Inainte de mux
+00000012
+00000000
+00000009
+00000008
+Dupa ALU
+6
+00000012
+00000000000000000000000000000000
+00000008
+Dupa 4_1 Inainte de mux2_1
+00000000
+0000005c
+0
+00000000
+Dupa ALU
+6
+00000012
+00000000000000000000000000000000
+00000012
+Dupa 4_1 Inainte de mux2_1
+00000000
+xxxxxxxx
+0
+00000000
+Inainte de mux
+xxxxxxxx
+xxxxxxxx
+00000003
+00000012
+Dupa ALU
+2
+xxxxxxxx
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+00000012
+Dupa 4_1 Inainte de mux2_1
+xxxxxxxx
+xxxxxxxx
+0
+xxxxxxxx
+Dupa ALU
+2
+xxxxxxxx
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+xxxxxxxx
+Inainte de mux
+xxxxxxxx
+xxxxxxxx
+00000012
+xxxxxxxx
+Inainte de mux
+xxxxxxxx
+xxxxxxxx
+xxxxxxxx
+xxxxxxxx
+$finish called at time : 210 ns : File "D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID/IF_ID.srcs/sim_1/new/test_riscv.v" Line 31
+xsim: Time (s): cpu = 00:00:08 ; elapsed = 00:00:05 . Memory (MB): peak = 1202.379 ; gain = 31.078
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'RISC_V_TB_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:10 ; elapsed = 00:00:20 . Memory (MB): peak = 1202.379 ; gain = 31.078
+add_wave {{/RISC_V_TB/procesor/d_mem}} 
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-12493] Simulation top is 'RISC_V_TB'
+WARNING: [Vivado 12-13340] Unable to auto find GCC executables from simulator install path! (path not set)
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID/IF_ID.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-72] Using boost library from 'D:/Downloads/Vivado/2024.2/tps/boost_1_72_0'
+INFO: [SIM-utils-54] Inspecting design source files for 'RISC_V_TB' in fileset 'sim_1'...
+INFO: [SIM-utils-43] Exported 'D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID/IF_ID.sim/sim_1/behav/xsim/code.mem'
+INFO: [SIM-utils-43] Exported 'D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID/IF_ID.sim/sim_1/behav/xsim/code.mem'
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID/IF_ID.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -prj RISC_V_TB_vlog.prj"
+INFO: [USF-XSim-69] 'compile' step finished in '3' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID/IF_ID.sim/sim_1/behav/xsim'
+"xelab --incr --debug all --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot RISC_V_TB_behav xil_defaultlib.RISC_V_TB xil_defaultlib.glbl -log elaborate.log"
+Vivado Simulator v2024.2.0
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: D:/Downloads/Vivado/2024.2/bin/unwrapped/win64.o/xelab.exe --incr --debug all --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot RISC_V_TB_behav xil_defaultlib.RISC_V_TB xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+INFO: [XSIM 43-4323] No Change in HDL. Linking previously generated obj files to create kernel
+INFO: [USF-XSim-69] 'elaborate' step finished in '3' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID/IF_ID.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "RISC_V_TB_behav -key {Behavioral:sim_1:Functional:RISC_V_TB} -tclbatch {RISC_V_TB.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Time resolution is 1 ps
+source RISC_V_TB.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+Dupa 4_1 Inainte de mux2_1
+xxxxxxxx
+00000000
+0
+xxxxxxxx
+Inainte de mux
+00000000
+00000000
+00000000
+00000000
+Dupa ALU
+2
+xxxxxxxx
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+xxxxxxxx
+Dupa ALU
+2
+00000000
+00000000000000000000000000000000
+xxxxxxxx
+Dupa 4_1 Inainte de mux2_1
+00000000
+00000000
+0
+00000000
+Dupa ALU
+2
+00000000
+00000000000000000000000000000000
+00000000
+Inainte de mux
+00000001
+00000000
+00000000
+00000000
+Dupa ALU
+2
+00000001
+00000000000000000000000000000000
+00000000
+Dupa ALU
+2
+00000001
+00000000000000000000000000000000
+00000001
+Dupa 4_1 Inainte de mux2_1
+00000000
+00000001
+1
+00000001
+Inainte de mux
+00000001
+00000001
+00000000
+00000001
+Dupa ALU
+2
+00000001
+00000000000000000000000000000001
+00000001
+Dupa 4_1 Inainte de mux2_1
+00000001
+00000001
+1
+00000001
+Dupa ALU
+2
+00000001
+00000000000000000000000000000001
+00000002
+Dupa 4_1 Inainte de mux2_1
+00000001
+00000000
+0
+00000001
+Inainte de mux
+00000001
+00000002
+00000001
+00000002
+Dupa 4_1 Inainte de mux2_1
+00000002
+00000000
+0
+00000002
+Dupa ALU
+0
+00000001
+00000000000000000000000000000010
+00000002
+Dupa ALU
+0
+00000002
+00000000000000000000000000000010
+00000000
+Dupa 4_1 Inainte de mux2_1
+00000001
+00000000
+0
+00000001
+Dupa ALU
+0
+00000002
+00000000000000000000000000000001
+00000000
+Dupa 4_1 Inainte de mux2_1
+00000001
+00000001
+1
+00000001
+Inainte de mux
+00000001
+00000001
+00000002
+00000000
+Dupa 4_1 Inainte de mux2_1
+00000002
+00000001
+1
+00000001
+Dupa ALU
+1
+00000000
+00000000000000000000000000000001
+00000000
+Dupa ALU
+1
+00000002
+00000000000000000000000000000001
+00000001
+Dupa ALU
+1
+00000002
+00000000000000000000000000000001
+00000003
+Dupa 4_1 Inainte de mux2_1
+00000002
+00000004
+1
+00000004
+Inainte de mux
+00000005
+00000004
+00000000
+00000003
+Dupa ALU
+2
+00000000
+00000000000000000000000000000100
+00000003
+Dupa 4_1 Inainte de mux2_1
+00000000
+00000004
+1
+00000004
+Dupa ALU
+2
+00000005
+00000000000000000000000000000100
+00000004
+Dupa 4_1 Inainte de mux2_1
+00000003
+00000004
+1
+00000004
+Dupa ALU
+2
+00000005
+00000000000000000000000000000100
+00000009
+Dupa 4_1 Inainte de mux2_1
+00000003
+00000008
+1
+00000008
+Inainte de mux
+00000000
+00000008
+00000003
+00000009
+Dupa ALU
+2
+00000000
+00000000000000000000000000001000
+00000009
+Dupa 4_1 Inainte de mux2_1
+00000009
+00000008
+1
+00000008
+Dupa ALU
+2
+00000000
+00000000000000000000000000001000
+00000008
+Dupa 4_1 Inainte de mux2_1
+00000008
+00000008
+1
+00000008
+Dupa 4_1 Inainte de mux2_1
+00000008
+0000005c
+0
+00000008
+Inainte de mux
+00000012
+00000000
+00000009
+00000008
+Dupa ALU
+6
+00000012
+00000000000000000000000000000000
+00000008
+Dupa 4_1 Inainte de mux2_1
+00000000
+0000005c
+0
+00000000
+Dupa ALU
+6
+00000012
+00000000000000000000000000000000
+00000012
+Dupa 4_1 Inainte de mux2_1
+00000000
+xxxxxxxx
+0
+00000000
+Inainte de mux
+xxxxxxxx
+xxxxxxxx
+00000003
+00000012
+Dupa ALU
+2
+xxxxxxxx
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+00000012
+Dupa 4_1 Inainte de mux2_1
+xxxxxxxx
+xxxxxxxx
+0
+xxxxxxxx
+Dupa ALU
+2
+xxxxxxxx
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+xxxxxxxx
+Inainte de mux
+xxxxxxxx
+xxxxxxxx
+00000012
+xxxxxxxx
+Inainte de mux
+xxxxxxxx
+xxxxxxxx
+xxxxxxxx
+xxxxxxxx
+$finish called at time : 210 ns : File "D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID/IF_ID.srcs/sim_1/new/test_riscv.v" Line 31
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'RISC_V_TB_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:05 ; elapsed = 00:00:10 . Memory (MB): peak = 1221.660 ; gain = 0.000
+add_wave {{/RISC_V_TB/procesor/instruction_fetch/INSTRUCTION_MEMORY_MODULE/codeMemory}} 
+current_wave_config {Untitled 4}
+Untitled 4
+add_wave {{/RISC_V_TB/procesor/d_mem}} 
+add_wave {{/RISC_V_TB/procesor/d_mem/memData}} 
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-12493] Simulation top is 'RISC_V_TB'
+WARNING: [Vivado 12-13340] Unable to auto find GCC executables from simulator install path! (path not set)
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID/IF_ID.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-72] Using boost library from 'D:/Downloads/Vivado/2024.2/tps/boost_1_72_0'
+INFO: [SIM-utils-54] Inspecting design source files for 'RISC_V_TB' in fileset 'sim_1'...
+INFO: [SIM-utils-43] Exported 'D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID/IF_ID.sim/sim_1/behav/xsim/code.mem'
+INFO: [SIM-utils-43] Exported 'D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID/IF_ID.sim/sim_1/behav/xsim/code.mem'
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID/IF_ID.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -prj RISC_V_TB_vlog.prj"
+INFO: [USF-XSim-69] 'compile' step finished in '4' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID/IF_ID.sim/sim_1/behav/xsim'
+"xelab --incr --debug all --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot RISC_V_TB_behav xil_defaultlib.RISC_V_TB xil_defaultlib.glbl -log elaborate.log"
+Vivado Simulator v2024.2.0
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: D:/Downloads/Vivado/2024.2/bin/unwrapped/win64.o/xelab.exe --incr --debug all --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot RISC_V_TB_behav xil_defaultlib.RISC_V_TB xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+INFO: [XSIM 43-4323] No Change in HDL. Linking previously generated obj files to create kernel
+INFO: [USF-XSim-69] 'elaborate' step finished in '3' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID/IF_ID.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "RISC_V_TB_behav -key {Behavioral:sim_1:Functional:RISC_V_TB} -tclbatch {RISC_V_TB.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Time resolution is 1 ps
+source RISC_V_TB.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+Dupa 4_1 Inainte de mux2_1
+xxxxxxxx
+00000000
+0
+xxxxxxxx
+Inainte de mux
+00000000
+00000000
+00000000
+00000000
+Dupa ALU
+2
+xxxxxxxx
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+xxxxxxxx
+Dupa ALU
+2
+00000000
+00000000000000000000000000000000
+xxxxxxxx
+Dupa 4_1 Inainte de mux2_1
+00000000
+00000000
+0
+00000000
+Dupa ALU
+2
+00000000
+00000000000000000000000000000000
+00000000
+Inainte de mux
+00000001
+00000000
+00000000
+00000000
+Dupa ALU
+2
+00000001
+00000000000000000000000000000000
+00000000
+Dupa ALU
+2
+00000001
+00000000000000000000000000000000
+00000001
+Dupa 4_1 Inainte de mux2_1
+00000000
+00000001
+1
+00000001
+Inainte de mux
+00000001
+00000001
+00000000
+00000001
+Dupa ALU
+2
+00000001
+00000000000000000000000000000001
+00000001
+Dupa 4_1 Inainte de mux2_1
+00000001
+00000001
+1
+00000001
+Dupa ALU
+2
+00000001
+00000000000000000000000000000001
+00000002
+Dupa 4_1 Inainte de mux2_1
+00000001
+00000000
+0
+00000001
+Inainte de mux
+00000001
+00000002
+00000001
+00000002
+Dupa 4_1 Inainte de mux2_1
+00000002
+00000000
+0
+00000002
+Dupa ALU
+0
+00000001
+00000000000000000000000000000010
+00000002
+Dupa ALU
+0
+00000002
+00000000000000000000000000000010
+00000000
+Dupa 4_1 Inainte de mux2_1
+00000001
+00000000
+0
+00000001
+Dupa ALU
+0
+00000002
+00000000000000000000000000000001
+00000000
+Dupa 4_1 Inainte de mux2_1
+00000001
+00000001
+1
+00000001
+Inainte de mux
+00000001
+00000001
+00000002
+00000000
+Dupa 4_1 Inainte de mux2_1
+00000002
+00000001
+1
+00000001
+Dupa ALU
+1
+00000000
+00000000000000000000000000000001
+00000000
+Dupa ALU
+1
+00000002
+00000000000000000000000000000001
+00000001
+Dupa ALU
+1
+00000002
+00000000000000000000000000000001
+00000003
+Dupa 4_1 Inainte de mux2_1
+00000002
+00000004
+1
+00000004
+Inainte de mux
+00000005
+00000004
+00000000
+00000003
+Dupa ALU
+2
+00000000
+00000000000000000000000000000100
+00000003
+Dupa 4_1 Inainte de mux2_1
+00000000
+00000004
+1
+00000004
+Dupa ALU
+2
+00000005
+00000000000000000000000000000100
+00000004
+Dupa 4_1 Inainte de mux2_1
+00000003
+00000004
+1
+00000004
+Dupa ALU
+2
+00000005
+00000000000000000000000000000100
+00000009
+Dupa 4_1 Inainte de mux2_1
+00000003
+00000008
+1
+00000008
+Inainte de mux
+00000000
+00000008
+00000003
+00000009
+Dupa ALU
+2
+00000000
+00000000000000000000000000001000
+00000009
+Dupa 4_1 Inainte de mux2_1
+00000009
+00000008
+1
+00000008
+Dupa ALU
+2
+00000000
+00000000000000000000000000001000
+00000008
+Dupa 4_1 Inainte de mux2_1
+00000008
+00000008
+1
+00000008
+Dupa 4_1 Inainte de mux2_1
+00000008
+0000005c
+0
+00000008
+Inainte de mux
+00000012
+00000000
+00000009
+00000008
+Dupa ALU
+6
+00000012
+00000000000000000000000000000000
+00000008
+Dupa 4_1 Inainte de mux2_1
+00000000
+0000005c
+0
+00000000
+Dupa ALU
+6
+00000012
+00000000000000000000000000000000
+00000012
+Dupa 4_1 Inainte de mux2_1
+00000000
+xxxxxxxx
+0
+00000000
+Inainte de mux
+xxxxxxxx
+xxxxxxxx
+00000003
+00000012
+Dupa ALU
+2
+xxxxxxxx
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+00000012
+Dupa 4_1 Inainte de mux2_1
+xxxxxxxx
+xxxxxxxx
+0
+xxxxxxxx
+Dupa ALU
+2
+xxxxxxxx
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+xxxxxxxx
+Inainte de mux
+xxxxxxxx
+xxxxxxxx
+00000012
+xxxxxxxx
+Inainte de mux
+xxxxxxxx
+xxxxxxxx
+xxxxxxxx
+xxxxxxxx
+$finish called at time : 210 ns : File "D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID/IF_ID.srcs/sim_1/new/test_riscv.v" Line 31
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'RISC_V_TB_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:04 ; elapsed = 00:00:10 . Memory (MB): peak = 2261.293 ; gain = 0.000
+current_wave_config {Untitled 6}
+Untitled 6
+add_wave {{/RISC_V_TB/procesor/d_mem/memData}} 
+current_wave_config {Untitled 6}
+Untitled 6
+add_wave {{/RISC_V_TB/procesor/d_mem/i}} 
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-12493] Simulation top is 'RISC_V_TB'
+WARNING: [Vivado 12-13340] Unable to auto find GCC executables from simulator install path! (path not set)
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID/IF_ID.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-72] Using boost library from 'D:/Downloads/Vivado/2024.2/tps/boost_1_72_0'
+INFO: [SIM-utils-54] Inspecting design source files for 'RISC_V_TB' in fileset 'sim_1'...
+INFO: [SIM-utils-43] Exported 'D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID/IF_ID.sim/sim_1/behav/xsim/code.mem'
+INFO: [SIM-utils-43] Exported 'D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID/IF_ID.sim/sim_1/behav/xsim/code.mem'
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID/IF_ID.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -prj RISC_V_TB_vlog.prj"
+INFO: [USF-XSim-69] 'compile' step finished in '3' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID/IF_ID.sim/sim_1/behav/xsim'
+"xelab --incr --debug all --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot RISC_V_TB_behav xil_defaultlib.RISC_V_TB xil_defaultlib.glbl -log elaborate.log"
+Vivado Simulator v2024.2.0
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: D:/Downloads/Vivado/2024.2/bin/unwrapped/win64.o/xelab.exe --incr --debug all --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot RISC_V_TB_behav xil_defaultlib.RISC_V_TB xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+INFO: [XSIM 43-4323] No Change in HDL. Linking previously generated obj files to create kernel
+INFO: [USF-XSim-69] 'elaborate' step finished in '3' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID/IF_ID.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "RISC_V_TB_behav -key {Behavioral:sim_1:Functional:RISC_V_TB} -tclbatch {RISC_V_TB.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Time resolution is 1 ps
+source RISC_V_TB.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+Dupa 4_1 Inainte de mux2_1
+xxxxxxxx
+00000000
+0
+xxxxxxxx
+Inainte de mux
+00000000
+00000000
+00000000
+00000000
+Dupa ALU
+2
+xxxxxxxx
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+xxxxxxxx
+Dupa ALU
+2
+00000000
+00000000000000000000000000000000
+xxxxxxxx
+Dupa 4_1 Inainte de mux2_1
+00000000
+00000000
+0
+00000000
+Dupa ALU
+2
+00000000
+00000000000000000000000000000000
+00000000
+Inainte de mux
+00000001
+00000000
+00000000
+00000000
+Dupa ALU
+2
+00000001
+00000000000000000000000000000000
+00000000
+Dupa ALU
+2
+00000001
+00000000000000000000000000000000
+00000001
+Dupa 4_1 Inainte de mux2_1
+00000000
+00000001
+1
+00000001
+Inainte de mux
+00000001
+00000001
+00000000
+00000001
+Dupa ALU
+2
+00000001
+00000000000000000000000000000001
+00000001
+Dupa 4_1 Inainte de mux2_1
+00000001
+00000001
+1
+00000001
+Dupa ALU
+2
+00000001
+00000000000000000000000000000001
+00000002
+Dupa 4_1 Inainte de mux2_1
+00000001
+00000000
+0
+00000001
+Inainte de mux
+00000001
+00000002
+00000001
+00000002
+Dupa 4_1 Inainte de mux2_1
+00000002
+00000000
+0
+00000002
+Dupa ALU
+0
+00000001
+00000000000000000000000000000010
+00000002
+Dupa ALU
+0
+00000002
+00000000000000000000000000000010
+00000000
+Dupa 4_1 Inainte de mux2_1
+00000001
+00000000
+0
+00000001
+Dupa ALU
+0
+00000002
+00000000000000000000000000000001
+00000000
+Dupa 4_1 Inainte de mux2_1
+00000001
+00000001
+1
+00000001
+Inainte de mux
+00000001
+00000001
+00000002
+00000000
+Dupa 4_1 Inainte de mux2_1
+00000002
+00000001
+1
+00000001
+Dupa ALU
+1
+00000000
+00000000000000000000000000000001
+00000000
+Dupa ALU
+1
+00000002
+00000000000000000000000000000001
+00000001
+Dupa ALU
+1
+00000002
+00000000000000000000000000000001
+00000003
+Dupa 4_1 Inainte de mux2_1
+00000002
+00000004
+1
+00000004
+Inainte de mux
+00000005
+00000004
+00000000
+00000003
+Dupa ALU
+2
+00000000
+00000000000000000000000000000100
+00000003
+Dupa 4_1 Inainte de mux2_1
+00000000
+00000004
+1
+00000004
+Dupa ALU
+2
+00000005
+00000000000000000000000000000100
+00000004
+Dupa 4_1 Inainte de mux2_1
+00000003
+00000004
+1
+00000004
+Dupa ALU
+2
+00000005
+00000000000000000000000000000100
+00000009
+Dupa 4_1 Inainte de mux2_1
+00000003
+00000008
+1
+00000008
+Inainte de mux
+00000000
+00000008
+00000003
+00000009
+Dupa ALU
+2
+00000000
+00000000000000000000000000001000
+00000009
+Dupa 4_1 Inainte de mux2_1
+00000009
+00000008
+1
+00000008
+Dupa ALU
+2
+00000000
+00000000000000000000000000001000
+00000008
+Dupa 4_1 Inainte de mux2_1
+00000008
+00000008
+1
+00000008
+Dupa 4_1 Inainte de mux2_1
+00000008
+0000005c
+0
+00000008
+Inainte de mux
+00000012
+00000000
+00000009
+00000008
+Dupa ALU
+6
+00000012
+00000000000000000000000000000000
+00000008
+Dupa 4_1 Inainte de mux2_1
+00000000
+0000005c
+0
+00000000
+Dupa ALU
+6
+00000012
+00000000000000000000000000000000
+00000012
+Dupa 4_1 Inainte de mux2_1
+00000000
+xxxxxxxx
+0
+00000000
+Inainte de mux
+xxxxxxxx
+xxxxxxxx
+00000003
+00000012
+Dupa ALU
+2
+xxxxxxxx
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+00000012
+Dupa 4_1 Inainte de mux2_1
+xxxxxxxx
+xxxxxxxx
+0
+xxxxxxxx
+Dupa ALU
+2
+xxxxxxxx
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+xxxxxxxx
+Inainte de mux
+xxxxxxxx
+xxxxxxxx
+00000012
+xxxxxxxx
+Inainte de mux
+xxxxxxxx
+xxxxxxxx
+xxxxxxxx
+xxxxxxxx
+$finish called at time : 210 ns : File "D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID/IF_ID.srcs/sim_1/new/test_riscv.v" Line 31
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'RISC_V_TB_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:06 ; elapsed = 00:00:11 . Memory (MB): peak = 2290.180 ; gain = 0.000
+current_wave_config {Untitled 7}
+Untitled 7
+add_wave {{/RISC_V_TB/procesor/instruction_decode/REGISTER_FILE_MODULE/Registers}} 
+current_wave_config {Untitled 7}
+Untitled 7
+add_wave {{/RISC_V_TB/procesor/instruction_decode/REGISTER_FILE_MODULE/Registers}} 
+restart
+INFO: [Wavedata 42-604] Simulation restarted
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-12493] Simulation top is 'RISC_V_TB'
+WARNING: [Vivado 12-13340] Unable to auto find GCC executables from simulator install path! (path not set)
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID/IF_ID.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-72] Using boost library from 'D:/Downloads/Vivado/2024.2/tps/boost_1_72_0'
+INFO: [SIM-utils-54] Inspecting design source files for 'RISC_V_TB' in fileset 'sim_1'...
+INFO: [SIM-utils-43] Exported 'D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID/IF_ID.sim/sim_1/behav/xsim/code.mem'
+INFO: [SIM-utils-43] Exported 'D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID/IF_ID.sim/sim_1/behav/xsim/code.mem'
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID/IF_ID.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -prj RISC_V_TB_vlog.prj"
+INFO: [USF-XSim-69] 'compile' step finished in '3' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID/IF_ID.sim/sim_1/behav/xsim'
+"xelab --incr --debug all --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot RISC_V_TB_behav xil_defaultlib.RISC_V_TB xil_defaultlib.glbl -log elaborate.log"
+Vivado Simulator v2024.2.0
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: D:/Downloads/Vivado/2024.2/bin/unwrapped/win64.o/xelab.exe --incr --debug all --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot RISC_V_TB_behav xil_defaultlib.RISC_V_TB xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+INFO: [XSIM 43-4323] No Change in HDL. Linking previously generated obj files to create kernel
+INFO: [USF-XSim-69] 'elaborate' step finished in '4' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID/IF_ID.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "RISC_V_TB_behav -key {Behavioral:sim_1:Functional:RISC_V_TB} -tclbatch {RISC_V_TB.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Time resolution is 1 ps
+source RISC_V_TB.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+Dupa 4_1 Inainte de mux2_1
+xxxxxxxx
+00000000
+0
+xxxxxxxx
+Inainte de mux
+00000000
+00000000
+00000000
+00000000
+Dupa ALU
+2
+xxxxxxxx
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+xxxxxxxx
+Dupa ALU
+2
+00000000
+00000000000000000000000000000000
+xxxxxxxx
+Dupa 4_1 Inainte de mux2_1
+00000000
+00000000
+0
+00000000
+Dupa ALU
+2
+00000000
+00000000000000000000000000000000
+00000000
+Inainte de mux
+00000001
+00000000
+00000000
+00000000
+Dupa ALU
+2
+00000001
+00000000000000000000000000000000
+00000000
+Dupa ALU
+2
+00000001
+00000000000000000000000000000000
+00000001
+Dupa 4_1 Inainte de mux2_1
+00000000
+00000001
+1
+00000001
+Inainte de mux
+00000001
+00000001
+00000000
+00000001
+Dupa ALU
+2
+00000001
+00000000000000000000000000000001
+00000001
+Dupa 4_1 Inainte de mux2_1
+00000001
+00000001
+1
+00000001
+Dupa ALU
+2
+00000001
+00000000000000000000000000000001
+00000002
+Dupa 4_1 Inainte de mux2_1
+00000001
+00000000
+0
+00000001
+Inainte de mux
+00000001
+00000002
+00000001
+00000002
+Dupa 4_1 Inainte de mux2_1
+00000002
+00000000
+0
+00000002
+Dupa ALU
+0
+00000001
+00000000000000000000000000000010
+00000002
+Dupa ALU
+0
+00000002
+00000000000000000000000000000010
+00000000
+Dupa 4_1 Inainte de mux2_1
+00000001
+00000000
+0
+00000001
+Dupa ALU
+0
+00000002
+00000000000000000000000000000001
+00000000
+Dupa 4_1 Inainte de mux2_1
+00000001
+00000001
+1
+00000001
+Inainte de mux
+00000001
+00000001
+00000002
+00000000
+Dupa 4_1 Inainte de mux2_1
+00000002
+00000001
+1
+00000001
+Dupa ALU
+1
+00000000
+00000000000000000000000000000001
+00000000
+Dupa ALU
+1
+00000002
+00000000000000000000000000000001
+00000001
+Dupa ALU
+1
+00000002
+00000000000000000000000000000001
+00000003
+Dupa 4_1 Inainte de mux2_1
+00000002
+00000004
+1
+00000004
+Inainte de mux
+00000005
+00000004
+00000000
+00000003
+Dupa ALU
+2
+00000000
+00000000000000000000000000000100
+00000003
+Dupa 4_1 Inainte de mux2_1
+00000000
+00000004
+1
+00000004
+Dupa ALU
+2
+00000005
+00000000000000000000000000000100
+00000004
+Dupa 4_1 Inainte de mux2_1
+00000003
+00000004
+1
+00000004
+Dupa ALU
+2
+00000005
+00000000000000000000000000000100
+00000009
+Dupa 4_1 Inainte de mux2_1
+00000003
+00000008
+1
+00000008
+Inainte de mux
+00000000
+00000008
+00000003
+00000009
+Dupa ALU
+2
+00000000
+00000000000000000000000000001000
+00000009
+Dupa 4_1 Inainte de mux2_1
+00000009
+00000008
+1
+00000008
+Dupa ALU
+2
+00000000
+00000000000000000000000000001000
+00000008
+Dupa 4_1 Inainte de mux2_1
+00000008
+00000008
+1
+00000008
+Dupa 4_1 Inainte de mux2_1
+00000008
+0000005c
+0
+00000008
+Inainte de mux
+00000012
+00000000
+00000009
+00000008
+Dupa ALU
+6
+00000012
+00000000000000000000000000000000
+00000008
+Dupa 4_1 Inainte de mux2_1
+00000000
+0000005c
+0
+00000000
+Dupa ALU
+6
+00000012
+00000000000000000000000000000000
+00000012
+Dupa 4_1 Inainte de mux2_1
+00000000
+xxxxxxxx
+0
+00000000
+Inainte de mux
+xxxxxxxx
+xxxxxxxx
+00000003
+00000012
+Dupa ALU
+2
+xxxxxxxx
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+00000012
+Dupa 4_1 Inainte de mux2_1
+xxxxxxxx
+xxxxxxxx
+0
+xxxxxxxx
+Dupa ALU
+2
+xxxxxxxx
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+xxxxxxxx
+Inainte de mux
+xxxxxxxx
+xxxxxxxx
+00000012
+xxxxxxxx
+Inainte de mux
+xxxxxxxx
+xxxxxxxx
+xxxxxxxx
+xxxxxxxx
+$finish called at time : 210 ns : File "D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID/IF_ID.srcs/sim_1/new/test_riscv.v" Line 31
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'RISC_V_TB_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:04 ; elapsed = 00:00:11 . Memory (MB): peak = 2290.180 ; gain = 0.000
+current_wave_config {Untitled 8}
+Untitled 8
+add_wave {{/RISC_V_TB/procesor/instruction_decode/REGISTER_FILE_MODULE/Registers}} 
+restart
+INFO: [Wavedata 42-604] Simulation restarted
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-12493] Simulation top is 'RISC_V_TB'
+WARNING: [Vivado 12-13340] Unable to auto find GCC executables from simulator install path! (path not set)
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID/IF_ID.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-72] Using boost library from 'D:/Downloads/Vivado/2024.2/tps/boost_1_72_0'
+INFO: [SIM-utils-54] Inspecting design source files for 'RISC_V_TB' in fileset 'sim_1'...
+INFO: [SIM-utils-43] Exported 'D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID/IF_ID.sim/sim_1/behav/xsim/code.mem'
+INFO: [SIM-utils-43] Exported 'D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID/IF_ID.sim/sim_1/behav/xsim/code.mem'
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID/IF_ID.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -prj RISC_V_TB_vlog.prj"
+INFO: [USF-XSim-69] 'compile' step finished in '3' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID/IF_ID.sim/sim_1/behav/xsim'
+"xelab --incr --debug all --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot RISC_V_TB_behav xil_defaultlib.RISC_V_TB xil_defaultlib.glbl -log elaborate.log"
+Vivado Simulator v2024.2.0
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: D:/Downloads/Vivado/2024.2/bin/unwrapped/win64.o/xelab.exe --incr --debug all --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot RISC_V_TB_behav xil_defaultlib.RISC_V_TB xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+INFO: [XSIM 43-4323] No Change in HDL. Linking previously generated obj files to create kernel
+INFO: [USF-XSim-69] 'elaborate' step finished in '4' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID/IF_ID.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "RISC_V_TB_behav -key {Behavioral:sim_1:Functional:RISC_V_TB} -tclbatch {RISC_V_TB.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Time resolution is 1 ps
+source RISC_V_TB.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+Dupa 4_1 Inainte de mux2_1
+xxxxxxxx
+00000000
+0
+xxxxxxxx
+Inainte de mux
+00000000
+00000000
+00000000
+00000000
+Dupa ALU
+2
+xxxxxxxx
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+xxxxxxxx
+Dupa ALU
+2
+00000000
+00000000000000000000000000000000
+xxxxxxxx
+Dupa 4_1 Inainte de mux2_1
+00000000
+00000000
+0
+00000000
+Dupa ALU
+2
+00000000
+00000000000000000000000000000000
+00000000
+Inainte de mux
+00000001
+00000000
+00000000
+00000000
+Dupa ALU
+2
+00000001
+00000000000000000000000000000000
+00000000
+Dupa ALU
+2
+00000001
+00000000000000000000000000000000
+00000001
+Dupa 4_1 Inainte de mux2_1
+00000000
+00000001
+1
+00000001
+Inainte de mux
+00000001
+00000001
+00000000
+00000001
+Dupa ALU
+2
+00000001
+00000000000000000000000000000001
+00000001
+Dupa 4_1 Inainte de mux2_1
+00000001
+00000001
+1
+00000001
+Dupa ALU
+2
+00000001
+00000000000000000000000000000001
+00000002
+Dupa 4_1 Inainte de mux2_1
+00000001
+00000000
+0
+00000001
+Inainte de mux
+00000001
+00000002
+00000001
+00000002
+Dupa 4_1 Inainte de mux2_1
+00000002
+00000000
+0
+00000002
+Dupa ALU
+0
+00000001
+00000000000000000000000000000010
+00000002
+Dupa ALU
+0
+00000002
+00000000000000000000000000000010
+00000000
+Dupa 4_1 Inainte de mux2_1
+00000001
+00000000
+0
+00000001
+Dupa ALU
+0
+00000002
+00000000000000000000000000000001
+00000000
+Dupa 4_1 Inainte de mux2_1
+00000001
+00000001
+1
+00000001
+Inainte de mux
+00000001
+00000001
+00000002
+00000000
+Dupa 4_1 Inainte de mux2_1
+00000002
+00000001
+1
+00000001
+Dupa ALU
+1
+00000000
+00000000000000000000000000000001
+00000000
+Dupa ALU
+1
+00000002
+00000000000000000000000000000001
+00000001
+Dupa ALU
+1
+00000002
+00000000000000000000000000000001
+00000003
+Dupa 4_1 Inainte de mux2_1
+00000002
+00000004
+1
+00000004
+Inainte de mux
+00000005
+00000004
+00000000
+00000003
+Dupa ALU
+2
+00000000
+00000000000000000000000000000100
+00000003
+Dupa 4_1 Inainte de mux2_1
+00000000
+00000004
+1
+00000004
+Dupa ALU
+2
+00000005
+00000000000000000000000000000100
+00000004
+Dupa 4_1 Inainte de mux2_1
+00000003
+00000004
+1
+00000004
+Dupa ALU
+2
+00000005
+00000000000000000000000000000100
+00000009
+Dupa 4_1 Inainte de mux2_1
+00000003
+00000008
+1
+00000008
+Inainte de mux
+00000000
+00000008
+00000003
+00000009
+Dupa ALU
+2
+00000000
+00000000000000000000000000001000
+00000009
+Dupa 4_1 Inainte de mux2_1
+00000009
+00000008
+1
+00000008
+Dupa ALU
+2
+00000000
+00000000000000000000000000001000
+00000008
+Dupa 4_1 Inainte de mux2_1
+00000008
+00000008
+1
+00000008
+Dupa 4_1 Inainte de mux2_1
+00000008
+0000005c
+0
+00000008
+Inainte de mux
+00000012
+00000000
+00000009
+00000008
+Dupa ALU
+6
+00000012
+00000000000000000000000000000000
+00000008
+Dupa 4_1 Inainte de mux2_1
+00000000
+0000005c
+0
+00000000
+Dupa ALU
+6
+00000012
+00000000000000000000000000000000
+00000012
+Dupa 4_1 Inainte de mux2_1
+00000000
+xxxxxxxx
+0
+00000000
+Inainte de mux
+xxxxxxxx
+xxxxxxxx
+00000003
+00000012
+Dupa ALU
+2
+xxxxxxxx
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+00000012
+Dupa 4_1 Inainte de mux2_1
+xxxxxxxx
+xxxxxxxx
+0
+xxxxxxxx
+Dupa ALU
+2
+xxxxxxxx
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+xxxxxxxx
+Inainte de mux
+xxxxxxxx
+xxxxxxxx
+00000012
+xxxxxxxx
+Inainte de mux
+xxxxxxxx
+xxxxxxxx
+xxxxxxxx
+xxxxxxxx
+$finish called at time : 210 ns : File "D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID/IF_ID.srcs/sim_1/new/test_riscv.v" Line 31
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'RISC_V_TB_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:03 ; elapsed = 00:00:10 . Memory (MB): peak = 2290.180 ; gain = 0.000
+current_wave_config {Untitled 9}
+Untitled 9
+add_wave {{/RISC_V_TB/procesor/instruction_decode/REGISTER_FILE_MODULE/Registers}} 
+relaunch_sim
+Command: launch_simulation -step compile -simset sim_1 -mode behavioral
+INFO: [Vivado 12-12493] Simulation top is 'RISC_V_TB'
+WARNING: [Vivado 12-13340] Unable to auto find GCC executables from simulator install path! (path not set)
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID/IF_ID.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-72] Using boost library from 'D:/Downloads/Vivado/2024.2/tps/boost_1_72_0'
+INFO: [SIM-utils-54] Inspecting design source files for 'RISC_V_TB' in fileset 'sim_1'...
+INFO: [SIM-utils-43] Exported 'D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID/IF_ID.sim/sim_1/behav/xsim/code.mem'
+INFO: [SIM-utils-43] Exported 'D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID/IF_ID.sim/sim_1/behav/xsim/code.mem'
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID/IF_ID.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -prj RISC_V_TB_vlog.prj"
+INFO: [USF-XSim-69] 'compile' step finished in '3' seconds
+Command: launch_simulation -step elaborate -simset sim_1 -mode behavioral
+INFO: [Vivado 12-12493] Simulation top is 'RISC_V_TB'
+WARNING: [Vivado 12-13340] Unable to auto find GCC executables from simulator install path! (path not set)
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID/IF_ID.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID/IF_ID.sim/sim_1/behav/xsim'
+"xelab --incr --debug all --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot RISC_V_TB_behav xil_defaultlib.RISC_V_TB xil_defaultlib.glbl -log elaborate.log"
+Vivado Simulator v2024.2.0
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: D:/Downloads/Vivado/2024.2/bin/unwrapped/win64.o/xelab.exe --incr --debug all --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot RISC_V_TB_behav xil_defaultlib.RISC_V_TB xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+INFO: [XSIM 43-4323] No Change in HDL. Linking previously generated obj files to create kernel
+INFO: [USF-XSim-69] 'elaborate' step finished in '3' seconds
+Time resolution is 1 ps
+Dupa 4_1 Inainte de mux2_1
+xxxxxxxx
+00000000
+0
+xxxxxxxx
+Inainte de mux
+00000000
+00000000
+00000000
+00000000
+Dupa ALU
+2
+xxxxxxxx
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+xxxxxxxx
+Dupa ALU
+2
+00000000
+00000000000000000000000000000000
+xxxxxxxx
+Dupa 4_1 Inainte de mux2_1
+00000000
+00000000
+0
+00000000
+Dupa ALU
+2
+00000000
+00000000000000000000000000000000
+00000000
+Inainte de mux
+00000001
+00000000
+00000000
+00000000
+Dupa ALU
+2
+00000001
+00000000000000000000000000000000
+00000000
+Dupa ALU
+2
+00000001
+00000000000000000000000000000000
+00000001
+Dupa 4_1 Inainte de mux2_1
+00000000
+00000001
+1
+00000001
+Inainte de mux
+00000001
+00000001
+00000000
+00000001
+Dupa ALU
+2
+00000001
+00000000000000000000000000000001
+00000001
+Dupa 4_1 Inainte de mux2_1
+00000001
+00000001
+1
+00000001
+Dupa ALU
+2
+00000001
+00000000000000000000000000000001
+00000002
+Dupa 4_1 Inainte de mux2_1
+00000001
+00000000
+0
+00000001
+Inainte de mux
+00000001
+00000002
+00000001
+00000002
+Dupa 4_1 Inainte de mux2_1
+00000002
+00000000
+0
+00000002
+Dupa ALU
+0
+00000001
+00000000000000000000000000000010
+00000002
+Dupa ALU
+0
+00000002
+00000000000000000000000000000010
+00000000
+Dupa 4_1 Inainte de mux2_1
+00000001
+00000000
+0
+00000001
+Dupa ALU
+0
+00000002
+00000000000000000000000000000001
+00000000
+Dupa 4_1 Inainte de mux2_1
+00000001
+00000001
+1
+00000001
+Inainte de mux
+00000001
+00000001
+00000002
+00000000
+Dupa 4_1 Inainte de mux2_1
+00000002
+00000001
+1
+00000001
+Dupa ALU
+1
+00000000
+00000000000000000000000000000001
+00000000
+Dupa ALU
+1
+00000002
+00000000000000000000000000000001
+00000001
+Dupa ALU
+1
+00000002
+00000000000000000000000000000001
+00000003
+Dupa 4_1 Inainte de mux2_1
+00000002
+00000004
+1
+00000004
+Inainte de mux
+00000005
+00000004
+00000000
+00000003
+Dupa ALU
+2
+00000000
+00000000000000000000000000000100
+00000003
+Dupa 4_1 Inainte de mux2_1
+00000000
+00000004
+1
+00000004
+Dupa ALU
+2
+00000005
+00000000000000000000000000000100
+00000004
+Dupa 4_1 Inainte de mux2_1
+00000003
+00000004
+1
+00000004
+Dupa ALU
+2
+00000005
+00000000000000000000000000000100
+00000009
+Dupa 4_1 Inainte de mux2_1
+00000003
+00000008
+1
+00000008
+Inainte de mux
+00000000
+00000008
+00000003
+00000009
+Dupa ALU
+2
+00000000
+00000000000000000000000000001000
+00000009
+Dupa 4_1 Inainte de mux2_1
+00000009
+00000008
+1
+00000008
+Dupa ALU
+2
+00000000
+00000000000000000000000000001000
+00000008
+Dupa 4_1 Inainte de mux2_1
+00000008
+00000008
+1
+00000008
+Dupa 4_1 Inainte de mux2_1
+00000008
+0000005c
+0
+00000008
+Inainte de mux
+00000012
+00000000
+00000009
+00000008
+Dupa ALU
+6
+00000012
+00000000000000000000000000000000
+00000008
+Dupa 4_1 Inainte de mux2_1
+00000000
+0000005c
+0
+00000000
+Dupa ALU
+6
+00000012
+00000000000000000000000000000000
+00000012
+Dupa 4_1 Inainte de mux2_1
+00000000
+xxxxxxxx
+0
+00000000
+Inainte de mux
+xxxxxxxx
+xxxxxxxx
+00000003
+00000012
+Dupa ALU
+2
+xxxxxxxx
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+00000012
+Dupa 4_1 Inainte de mux2_1
+xxxxxxxx
+xxxxxxxx
+0
+xxxxxxxx
+Dupa ALU
+2
+xxxxxxxx
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+xxxxxxxx
+Inainte de mux
+xxxxxxxx
+xxxxxxxx
+00000012
+xxxxxxxx
+Inainte de mux
+xxxxxxxx
+xxxxxxxx
+xxxxxxxx
+xxxxxxxx
+$finish called at time : 210 ns : File "D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID/IF_ID.srcs/sim_1/new/test_riscv.v" Line 31
+relaunch_sim: Time (s): cpu = 00:00:02 ; elapsed = 00:00:10 . Memory (MB): peak = 2290.180 ; gain = 0.000
+current_wave_config {Untitled 9}
+Untitled 9
+add_wave {{/RISC_V_TB/procesor/d_mem/memData}} 
+relaunch_sim
+Command: launch_simulation -step compile -simset sim_1 -mode behavioral
+INFO: [Vivado 12-12493] Simulation top is 'RISC_V_TB'
+WARNING: [Vivado 12-13340] Unable to auto find GCC executables from simulator install path! (path not set)
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID/IF_ID.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID/IF_ID.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -prj RISC_V_TB_vlog.prj"
+INFO: [USF-XSim-69] 'compile' step finished in '3' seconds
+Command: launch_simulation -step elaborate -simset sim_1 -mode behavioral
+INFO: [Vivado 12-12493] Simulation top is 'RISC_V_TB'
+WARNING: [Vivado 12-13340] Unable to auto find GCC executables from simulator install path! (path not set)
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID/IF_ID.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID/IF_ID.sim/sim_1/behav/xsim'
+"xelab --incr --debug all --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot RISC_V_TB_behav xil_defaultlib.RISC_V_TB xil_defaultlib.glbl -log elaborate.log"
+Vivado Simulator v2024.2.0
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: D:/Downloads/Vivado/2024.2/bin/unwrapped/win64.o/xelab.exe --incr --debug all --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot RISC_V_TB_behav xil_defaultlib.RISC_V_TB xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+INFO: [XSIM 43-4323] No Change in HDL. Linking previously generated obj files to create kernel
+INFO: [USF-XSim-69] 'elaborate' step finished in '4' seconds
+Time resolution is 1 ps
+Dupa 4_1 Inainte de mux2_1
+xxxxxxxx
+00000000
+0
+xxxxxxxx
+Inainte de mux
+00000000
+00000000
+00000000
+00000000
+Dupa ALU
+2
+xxxxxxxx
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+xxxxxxxx
+Dupa ALU
+2
+00000000
+00000000000000000000000000000000
+xxxxxxxx
+Dupa 4_1 Inainte de mux2_1
+00000000
+00000000
+0
+00000000
+Dupa ALU
+2
+00000000
+00000000000000000000000000000000
+00000000
+Inainte de mux
+00000001
+00000000
+00000000
+00000000
+Dupa ALU
+2
+00000001
+00000000000000000000000000000000
+00000000
+Dupa ALU
+2
+00000001
+00000000000000000000000000000000
+00000001
+Dupa 4_1 Inainte de mux2_1
+00000000
+00000001
+1
+00000001
+Inainte de mux
+00000001
+00000001
+00000000
+00000001
+Dupa ALU
+2
+00000001
+00000000000000000000000000000001
+00000001
+Dupa 4_1 Inainte de mux2_1
+00000001
+00000001
+1
+00000001
+Dupa ALU
+2
+00000001
+00000000000000000000000000000001
+00000002
+Dupa 4_1 Inainte de mux2_1
+00000001
+00000000
+0
+00000001
+Inainte de mux
+00000001
+00000002
+00000001
+00000002
+Dupa 4_1 Inainte de mux2_1
+00000002
+00000000
+0
+00000002
+Dupa ALU
+0
+00000001
+00000000000000000000000000000010
+00000002
+Dupa ALU
+0
+00000002
+00000000000000000000000000000010
+00000000
+Dupa 4_1 Inainte de mux2_1
+00000001
+00000000
+0
+00000001
+Dupa ALU
+0
+00000002
+00000000000000000000000000000001
+00000000
+Dupa 4_1 Inainte de mux2_1
+00000001
+00000001
+1
+00000001
+Inainte de mux
+00000001
+00000001
+00000002
+00000000
+Dupa 4_1 Inainte de mux2_1
+00000002
+00000001
+1
+00000001
+Dupa ALU
+1
+00000000
+00000000000000000000000000000001
+00000000
+Dupa ALU
+1
+00000002
+00000000000000000000000000000001
+00000001
+Dupa ALU
+1
+00000002
+00000000000000000000000000000001
+00000003
+Dupa 4_1 Inainte de mux2_1
+00000002
+00000004
+1
+00000004
+Inainte de mux
+00000005
+00000004
+00000000
+00000003
+Dupa ALU
+2
+00000000
+00000000000000000000000000000100
+00000003
+Dupa 4_1 Inainte de mux2_1
+00000000
+00000004
+1
+00000004
+Dupa ALU
+2
+00000005
+00000000000000000000000000000100
+00000004
+Dupa 4_1 Inainte de mux2_1
+00000003
+00000004
+1
+00000004
+Dupa ALU
+2
+00000005
+00000000000000000000000000000100
+00000009
+Dupa 4_1 Inainte de mux2_1
+00000003
+00000008
+1
+00000008
+Inainte de mux
+00000000
+00000008
+00000003
+00000009
+Dupa ALU
+2
+00000000
+00000000000000000000000000001000
+00000009
+Dupa 4_1 Inainte de mux2_1
+00000009
+00000008
+1
+00000008
+Dupa ALU
+2
+00000000
+00000000000000000000000000001000
+00000008
+Dupa 4_1 Inainte de mux2_1
+00000008
+00000008
+1
+00000008
+Dupa 4_1 Inainte de mux2_1
+00000008
+0000005c
+0
+00000008
+Inainte de mux
+00000012
+00000000
+00000009
+00000008
+Dupa ALU
+6
+00000012
+00000000000000000000000000000000
+00000008
+Dupa 4_1 Inainte de mux2_1
+00000000
+0000005c
+0
+00000000
+Dupa ALU
+6
+00000012
+00000000000000000000000000000000
+00000012
+Dupa 4_1 Inainte de mux2_1
+00000000
+xxxxxxxx
+0
+00000000
+Inainte de mux
+xxxxxxxx
+xxxxxxxx
+00000003
+00000012
+Dupa ALU
+2
+xxxxxxxx
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+00000012
+Dupa 4_1 Inainte de mux2_1
+xxxxxxxx
+xxxxxxxx
+0
+xxxxxxxx
+Dupa ALU
+2
+xxxxxxxx
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+xxxxxxxx
+Inainte de mux
+xxxxxxxx
+xxxxxxxx
+00000012
+xxxxxxxx
+Inainte de mux
+xxxxxxxx
+xxxxxxxx
+xxxxxxxx
+xxxxxxxx
+$finish called at time : 210 ns : File "D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID/IF_ID.srcs/sim_1/new/test_riscv.v" Line 31
+relaunch_sim: Time (s): cpu = 00:00:02 ; elapsed = 00:00:10 . Memory (MB): peak = 2290.180 ; gain = 0.000
+save_wave_config {D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID/RISC_V_TB_behav1.wcfg}
+add_files -fileset sim_1 -norecurse {{D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID/RISC_V_TB_behav1.wcfg}}
+set_property xsim.view {{D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID/RISC_V_TB_behav.wcfg} {D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID/RISC_V_TB_behav1.wcfg}} [get_filesets sim_1]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\imports\IF_ID\if_id_pipe.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\new\data_memory.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sim_1\new\test_riscv.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\new\ID.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\imports\IF_ID\if_id_pipe.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\imports\IF_ID\if_id_pipe.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\imports\IF_ID\if_id_pipe.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\new\data_memory.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sim_1\new\test_riscv.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\new\ID.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\new\ID.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\new\ID.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\imports\IF_ID\if_id_pipe.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\new\data_memory.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sim_1\new\test_riscv.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\new\ID.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sim_1\new\test_riscv.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sim_1\new\test_riscv.v:]
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-12493] Simulation top is 'RISC_V_TB'
+WARNING: [Vivado 12-13340] Unable to auto find GCC executables from simulator install path! (path not set)
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID/IF_ID.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-72] Using boost library from 'D:/Downloads/Vivado/2024.2/tps/boost_1_72_0'
+INFO: [SIM-utils-54] Inspecting design source files for 'RISC_V_TB' in fileset 'sim_1'...
+INFO: [SIM-utils-43] Exported 'D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID/IF_ID.sim/sim_1/behav/xsim/code.mem'
+INFO: [SIM-utils-43] Exported 'D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID/IF_ID.sim/sim_1/behav/xsim/code.mem'
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID/IF_ID.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -prj RISC_V_TB_vlog.prj"
+INFO: [USF-XSim-69] 'compile' step finished in '3' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID/IF_ID.sim/sim_1/behav/xsim'
+"xelab --incr --debug all --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot RISC_V_TB_behav xil_defaultlib.RISC_V_TB xil_defaultlib.glbl -log elaborate.log"
+Vivado Simulator v2024.2.0
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: D:/Downloads/Vivado/2024.2/bin/unwrapped/win64.o/xelab.exe --incr --debug all --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot RISC_V_TB_behav xil_defaultlib.RISC_V_TB xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+INFO: [XSIM 43-4323] No Change in HDL. Linking previously generated obj files to create kernel
+INFO: [USF-XSim-69] 'elaborate' step finished in '3' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID/IF_ID.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "RISC_V_TB_behav -key {Behavioral:sim_1:Functional:RISC_V_TB} -tclbatch {RISC_V_TB.tcl} -view {{D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID/RISC_V_TB_behav1.wcfg}} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Time resolution is 1 ps
+open_wave_config {D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID/RISC_V_TB_behav1.wcfg}
+source RISC_V_TB.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+Dupa 4_1 Inainte de mux2_1
+xxxxxxxx
+00000000
+0
+xxxxxxxx
+Inainte de mux
+00000000
+00000000
+00000000
+00000000
+Dupa ALU
+2
+xxxxxxxx
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+xxxxxxxx
+Dupa ALU
+2
+00000000
+00000000000000000000000000000000
+xxxxxxxx
+Dupa 4_1 Inainte de mux2_1
+00000000
+00000000
+0
+00000000
+Dupa ALU
+2
+00000000
+00000000000000000000000000000000
+00000000
+Inainte de mux
+00000001
+00000000
+00000000
+00000000
+Dupa ALU
+2
+00000001
+00000000000000000000000000000000
+00000000
+Dupa ALU
+2
+00000001
+00000000000000000000000000000000
+00000001
+Dupa 4_1 Inainte de mux2_1
+00000000
+00000001
+1
+00000001
+Inainte de mux
+00000001
+00000001
+00000000
+00000001
+Dupa ALU
+2
+00000001
+00000000000000000000000000000001
+00000001
+Dupa 4_1 Inainte de mux2_1
+00000001
+00000001
+1
+00000001
+Dupa ALU
+2
+00000001
+00000000000000000000000000000001
+00000002
+Dupa 4_1 Inainte de mux2_1
+00000001
+00000000
+0
+00000001
+Inainte de mux
+00000001
+00000002
+00000001
+00000002
+Dupa 4_1 Inainte de mux2_1
+00000002
+00000000
+0
+00000002
+Dupa ALU
+0
+00000001
+00000000000000000000000000000010
+00000002
+Dupa ALU
+0
+00000002
+00000000000000000000000000000010
+00000000
+Dupa 4_1 Inainte de mux2_1
+00000001
+00000000
+0
+00000001
+Dupa ALU
+0
+00000002
+00000000000000000000000000000001
+00000000
+Dupa 4_1 Inainte de mux2_1
+00000001
+00000001
+1
+00000001
+Inainte de mux
+00000001
+00000001
+00000002
+00000000
+Dupa 4_1 Inainte de mux2_1
+00000002
+00000001
+1
+00000001
+Dupa ALU
+1
+00000000
+00000000000000000000000000000001
+00000000
+Dupa ALU
+1
+00000002
+00000000000000000000000000000001
+00000001
+Dupa ALU
+1
+00000002
+00000000000000000000000000000001
+00000003
+Dupa 4_1 Inainte de mux2_1
+00000002
+00000004
+1
+00000004
+Inainte de mux
+00000005
+00000004
+00000000
+00000003
+Dupa ALU
+2
+00000000
+00000000000000000000000000000100
+00000003
+Dupa 4_1 Inainte de mux2_1
+00000000
+00000004
+1
+00000004
+Dupa ALU
+2
+00000005
+00000000000000000000000000000100
+00000004
+Dupa 4_1 Inainte de mux2_1
+00000003
+00000004
+1
+00000004
+Dupa ALU
+2
+00000005
+00000000000000000000000000000100
+00000009
+Dupa 4_1 Inainte de mux2_1
+00000003
+00000008
+1
+00000008
+Inainte de mux
+00000000
+00000008
+00000003
+00000009
+Dupa ALU
+2
+00000000
+00000000000000000000000000001000
+00000009
+Dupa 4_1 Inainte de mux2_1
+00000009
+00000008
+1
+00000008
+Dupa ALU
+2
+00000000
+00000000000000000000000000001000
+00000008
+Dupa 4_1 Inainte de mux2_1
+00000008
+00000008
+1
+00000008
+Dupa 4_1 Inainte de mux2_1
+00000008
+0000005c
+0
+00000008
+Inainte de mux
+00000012
+00000000
+00000009
+00000008
+Dupa ALU
+6
+00000012
+00000000000000000000000000000000
+00000008
+Dupa 4_1 Inainte de mux2_1
+00000000
+0000005c
+0
+00000000
+Dupa ALU
+6
+00000012
+00000000000000000000000000000000
+00000012
+Dupa 4_1 Inainte de mux2_1
+00000000
+xxxxxxxx
+0
+00000000
+Inainte de mux
+xxxxxxxx
+xxxxxxxx
+00000003
+00000012
+Dupa ALU
+2
+xxxxxxxx
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+00000012
+Dupa 4_1 Inainte de mux2_1
+xxxxxxxx
+xxxxxxxx
+0
+xxxxxxxx
+Dupa ALU
+2
+xxxxxxxx
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+xxxxxxxx
+Inainte de mux
+xxxxxxxx
+xxxxxxxx
+00000012
+xxxxxxxx
+Inainte de mux
+xxxxxxxx
+xxxxxxxx
+xxxxxxxx
+xxxxxxxx
+$finish called at time : 210 ns : File "D:/Facultate/Facultate de fapt/Anu3/Sem1/APM/labs/labfinal/Lucrarea3/IF_ID/IF_ID.srcs/sim_1/new/test_riscv.v" Line 31
+xsim: Time (s): cpu = 00:00:10 ; elapsed = 00:00:05 . Memory (MB): peak = 2290.180 ; gain = 0.000
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'RISC_V_TB_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:12 ; elapsed = 00:00:12 . Memory (MB): peak = 2290.180 ; gain = 0.000
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\imports\IF_ID\if_id_pipe.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\new\data_memory.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\imports\IF_ID\mux2_1.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\new\MEM_WB.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sim_1\new\test_riscv.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\new\ID.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\imports\IF_ID\control_path.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\imports\IF_ID\if_id_pipe.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\imports\IF_ID\if_id_pipe.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\imports\IF_ID\if_id_pipe.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\new\data_memory.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\imports\IF_ID\mux2_1.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\new\MEM_WB.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sim_1\new\test_riscv.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\new\ID.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\imports\IF_ID\control_path.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\new\data_memory.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\new\data_memory.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\imports\IF_ID\if_id_pipe.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\new\data_memory.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\imports\IF_ID\mux2_1.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\new\MEM_WB.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sim_1\new\test_riscv.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\new\ID.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\imports\IF_ID\control_path.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\new\MEM_WB.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\new\MEM_WB.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\imports\IF_ID\if_id_pipe.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\new\data_memory.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\imports\IF_ID\mux2_1.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\new\MEM_WB.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sim_1\new\test_riscv.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\new\ID.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\imports\IF_ID\control_path.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\new\ID.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\new\ID.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\imports\IF_ID\if_id_pipe.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\new\data_memory.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\imports\IF_ID\mux2_1.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\new\MEM_WB.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sim_1\new\test_riscv.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\new\ID.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\imports\IF_ID\control_path.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\imports\IF_ID\mux2_1.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\imports\IF_ID\mux2_1.v:]
+ERROR: [Common 17-180] Spawn failed: No error
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\imports\IF_ID\if_id_pipe.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\new\data_memory.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\imports\IF_ID\mux2_1.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\new\MEM_WB.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sim_1\new\test_riscv.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\new\ID.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\imports\IF_ID\control_path.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\imports\IF_ID\control_path.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\imports\IF_ID\control_path.v:]
+ERROR: [Common 17-180] Spawn failed: No error
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\imports\IF_ID\if_id_pipe.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\new\data_memory.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\imports\IF_ID\mux2_1.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\new\MEM_WB.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sim_1\new\test_riscv.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\new\ID.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\imports\IF_ID\control_path.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\imports\IF_ID\mux2_1.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\imports\IF_ID\mux2_1.v:]
+ERROR: [Common 17-180] Spawn failed: No error
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\imports\IF_ID\if_id_pipe.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\new\data_memory.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\imports\IF_ID\mux2_1.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\new\MEM_WB.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sim_1\new\test_riscv.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\new\ID.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\imports\IF_ID\control_path.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\imports\IF_ID\if_id_pipe.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\imports\IF_ID\if_id_pipe.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\imports\IF_ID\if_id_pipe.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\new\data_memory.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\imports\IF_ID\mux2_1.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\new\MEM_WB.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sim_1\new\test_riscv.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\new\ID.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\imports\IF_ID\control_path.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\imports\IF_ID\control_path.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\imports\IF_ID\control_path.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\imports\IF_ID\if_id_pipe.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\new\data_memory.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\imports\IF_ID\mux2_1.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\new\MEM_WB.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sim_1\new\test_riscv.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\new\ID.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\imports\IF_ID\control_path.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\imports\IF_ID\mux2_1.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\imports\IF_ID\mux2_1.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\imports\IF_ID\if_id_pipe.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\new\data_memory.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\imports\IF_ID\mux2_1.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\new\MEM_WB.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sim_1\new\test_riscv.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\new\ID.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\imports\IF_ID\control_path.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\new\forwarding.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\new\ID.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\new\ID.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\imports\IF_ID\if_id_pipe.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\new\data_memory.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\imports\IF_ID\mux2_1.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\new\MEM_WB.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sim_1\new\test_riscv.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\new\ID.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\imports\IF_ID\control_path.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\new\forwarding.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sim_1\new\test_riscv.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sim_1\new\test_riscv.v:]
+ERROR: [Common 17-180] Spawn failed: No error
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\imports\IF_ID\if_id_pipe.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\new\data_memory.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\imports\IF_ID\mux2_1.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\new\MEM_WB.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sim_1\new\test_riscv.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\new\ID.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\imports\IF_ID\control_path.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\new\forwarding.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\new\data_memory.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\new\data_memory.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\imports\IF_ID\if_id_pipe.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\new\data_memory.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\imports\IF_ID\mux2_1.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\new\MEM_WB.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sim_1\new\test_riscv.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\new\ID.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\imports\IF_ID\control_path.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\new\forwarding.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\new\MEM_WB.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\Facultate\Facultate de fapt\Anu3\Sem1\APM\labs\labfinal\Lucrarea3\IF_ID\IF_ID.srcs\sources_1\new\MEM_WB.v:]
+ERROR: [Common 17-180] Spawn failed: No error
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+exit
+INFO: [Common 17-206] Exiting Vivado at Sat Jan  3 17:45:52 2026...
